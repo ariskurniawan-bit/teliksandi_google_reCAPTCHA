@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE phrases SYSTEM "entities.dtd">
+<epp:phrases xmlns="http://www.w3.org/1999/xhtml" xmlns:epp="http://eprints.org/ep3/phrase" xmlns:epc="http://eprints.org/ep3/control">
+  <epp:phrase id="Plugin/Screen/Admin/TeliksandiRecaptcha:title">Teliksandi Google reCAPTCHA</epp:phrase>
+  <epp:phrase id="Plugin/Screen/Admin/TeliksandiRecaptcha:description">Konfigurasi proteksi Google reCAPTCHA v2 Checkbox untuk Login EPrints dengan uji kunci langsung, tampilan 2 bahasa (EN/ID), dan pengaman anti-terkunci.</epp:phrase>
+  <epp:phrase id="Plugin/Screen/Admin/TeliksandiRecaptcha:action:save_settings:title">Simpan Pengaturan</epp:phrase>
+  <epp:phrase id="Plugin/Screen/Admin/TeliksandiRecaptcha:action:test_keys:title">Tes &amp; Verifikasi Kunci</epp:phrase>
+  <epp:phrase id="Plugin/Screen/Admin/TeliksandiRecaptcha:action:clear_keys:title">Hapus Kunci</epp:phrase>
+  <epp:phrase id="Plugin/Screen/Admin/TeliksandiRecaptcha:action:set_lang_en:title">English</epp:phrase>
+  <epp:phrase id="Plugin/Screen/Admin/TeliksandiRecaptcha:action:set_lang_id:title">Bahasa Indonesia</epp:phrase>
+
+  <epp:phrase id="Plugin/Screen/Login/TeliksandiRecaptcha:failed">Verifikasi Google reCAPTCHA gagal atau belum dicentang. Silakan centang "I'm not a robot" dan coba lagi.</epp:phrase>
+
+  <epp:phrase id="Plugin/Screen/EPMC/TeliksandiRecaptcha:title">Teliksandi Google reCAPTCHA</epp:phrase>
+</epp:phrases>

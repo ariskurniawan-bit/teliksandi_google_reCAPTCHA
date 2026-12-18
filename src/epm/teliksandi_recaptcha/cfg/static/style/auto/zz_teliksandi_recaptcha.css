@@ -1,0 +1,237 @@
+/* Teliksandi Google reCAPTCHA v2 (v1.0.0) */
+
+.ts-rc-login-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 0.95rem auto 0.65rem;
+  min-height: 78px;
+}
+
+.ts-rc-admin-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 880px;
+}
+
+.ts-rc-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 1.15rem 1.25rem;
+  box-shadow: 0 2px 10px rgba(7, 30, 61, 0.04);
+}
+
+.ts-rc-card h2 {
+  margin: 0 0 0.65rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #071e3d;
+}
+
+.ts-rc-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 0.45rem;
+}
+
+.ts-rc-card-head h2 {
+  margin: 0;
+}
+
+.ts-rc-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.72rem;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+}
+
+.ts-rc-badge-active {
+  background: #dcfce7;
+  color: #166534;
+  border: 1px solid #86efac;
+}
+
+.ts-rc-badge-ready {
+  background: #fef9c3;
+  color: #854d0e;
+  border: 1px solid #fde047;
+}
+
+.ts-rc-badge-standby {
+  background: #f1f5f9;
+  color: #475569;
+  border: 1px solid #cbd5e1;
+}
+
+.ts-rc-muted {
+  margin: 0;
+  color: #475569;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.ts-rc-verified-note {
+  margin-top: 0.7rem;
+  padding: 0.5rem 0.75rem;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 8px;
+  color: #166534;
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+.ts-rc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.85rem;
+  margin-top: 0.6rem;
+}
+
+.ts-rc-col-span {
+  grid-column: 1 / -1;
+}
+
+.ts-rc-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.ts-rc-field label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.ts-rc-field input[type="text"],
+.ts-rc-field input[type="password"],
+.ts-rc-field select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.52rem 0.72rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #f8fafc;
+  color: #0f172a;
+  font-size: 0.88rem;
+}
+
+.ts-rc-field input:focus,
+.ts-rc-field select:focus {
+  outline: none;
+  border-color: #0b2e59;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(11, 46, 89, 0.12);
+}
+
+.ts-rc-hint {
+  color: #64748b;
+  font-size: 0.78rem;
+}
+
+.ts-rc-checks {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-top: 1rem;
+}
+
+.ts-rc-check-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  padding: 0.65rem 0.8rem;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  font-size: 0.86rem;
+  line-height: 1.45;
+  color: #1e293b;
+  cursor: pointer;
+}
+
+.ts-rc-check-primary {
+  background: #eef4fb;
+  border-color: #bfdbfe;
+  font-weight: 600;
+}
+
+.ts-rc-check-row input[type="checkbox"] {
+  margin-top: 0.18rem;
+  flex-shrink: 0;
+}
+
+.ts-rc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+.ts-rc-btn-danger {
+  background: #fee2e2 !important;
+  color: #991b1b !important;
+  border-color: #fca5a5 !important;
+}
+
+.ts-rc-test-box {
+  margin-top: 0.85rem;
+}
+
+.ts-rc-guide-list {
+  margin: 0.35rem 0 0;
+  padding-left: 1.15rem;
+  color: #475569;
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+
+.ts-rc-guide-list li + li {
+  margin-top: 0.35rem;
+}
+
+.ts-rc-lang-bar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.ts-rc-lang-lbl {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #475569;
+  margin-right: 0.15rem;
+}
+
+.ts-rc-lang-btn {
+  padding: 0.32rem 0.78rem;
+  border-radius: 999px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.ts-rc-lang-btn:hover {
+  border-color: #0b2e59;
+  color: #071e3d;
+}
+
+.ts-rc-lang-btn.is-active {
+  background: #071e3d;
+  border-color: #071e3d;
+  color: #ffffff;
+}

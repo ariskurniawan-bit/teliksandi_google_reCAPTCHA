@@ -1,0 +1,155 @@
+<?xml version='1.0' encoding='utf-8'?>
+<epm id='http://bazaar.eprints.org/id/epm/teliksandi_recaptcha' xmlns='http://eprints.org/ep2/data/2.0'>
+  <epmid>teliksandi_recaptcha</epmid>
+  <uri>http://bazaar.eprints.org/id/epm/teliksandi_recaptcha</uri>
+  <documents>
+    <document id='http://bazaar.eprints.org/id/document/1'>
+      <docid>1</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id='http://bazaar.eprints.org/id/file/1'>
+          <fileid>1</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>epm/teliksandi_recaptcha/cfg/cfg.d/z_teliksandi_recaptcha.pl</filename>
+          <mime_type>text/x-perl</mime_type>
+          <hash>384137dd9ef230ce43108a54402cef6f</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1548</filesize>
+          <mtime>2026-12-18 08:59:45</mtime>
+        </file>
+        <file id='http://bazaar.eprints.org/id/file/2'>
+          <fileid>2</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>epm/teliksandi_recaptcha/cfg/lang/en/phrases/zz_teliksandi_recaptcha.xml</filename>
+          <mime_type>application/xml</mime_type>
+          <hash>860373f20245c6d33c24c87ea68622af</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1424</filesize>
+          <mtime>2026-12-18 08:59:45</mtime>
+        </file>
+        <file id='http://bazaar.eprints.org/id/file/3'>
+          <fileid>3</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>epm/teliksandi_recaptcha/cfg/lang/id/phrases/zz_teliksandi_recaptcha.xml</filename>
+          <mime_type>application/xml</mime_type>
+          <hash>184087e3776eadb092329d395edf6ae4</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1446</filesize>
+          <mtime>2026-12-18 08:59:45</mtime>
+        </file>
+        <file id='http://bazaar.eprints.org/id/file/4'>
+          <fileid>4</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>epm/teliksandi_recaptcha/cfg/static/style/auto/zz_teliksandi_recaptcha.css</filename>
+          <mime_type>text/css</mime_type>
+          <hash>5dd135af796bb9dbb88a64c0efdde965</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>3958</filesize>
+          <mtime>2026-12-18 08:59:45</mtime>
+        </file>
+        <file id='http://bazaar.eprints.org/id/file/5'>
+          <fileid>5</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>plugins/EPrints/Plugin/Screen/Admin/TeliksandiRecaptcha.pm</filename>
+          <mime_type>text/x-perl</mime_type>
+          <hash>6b6fa499dcb0a1b91fb09377c2abf916</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>17287</filesize>
+          <mtime>2026-12-18 08:59:29</mtime>
+        </file>
+        <file id='http://bazaar.eprints.org/id/file/6'>
+          <fileid>6</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>plugins/EPrints/Plugin/Screen/EPMC/TeliksandiRecaptcha.pm</filename>
+          <mime_type>text/x-perl</mime_type>
+          <hash>1aad6cc82658f8a730e9a01c00e099eb</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1069</filesize>
+          <mtime>2026-12-18 08:51:24</mtime>
+        </file>
+        <file id='http://bazaar.eprints.org/id/file/7'>
+          <fileid>7</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>plugins/EPrints/Plugin/Screen/Login/TeliksandiRecaptcha.pm</filename>
+          <mime_type>text/x-perl</mime_type>
+          <hash>783cea80437db6dbdc8669d3ba3cd02b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2723</filesize>
+          <mtime>2026-12-18 08:59:29</mtime>
+        </file>
+        <file id='http://bazaar.eprints.org/id/file/8'>
+          <fileid>8</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>plugins/EPrints/Plugin/Teliksandi/Recaptcha.pm</filename>
+          <mime_type>text/x-perl</mime_type>
+          <hash>3dc429fd917f70b639363562b75147e3</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>19637</filesize>
+          <mtime>2026-12-18 08:59:29</mtime>
+        </file>
+        <file id='http://bazaar.eprints.org/id/file/9'>
+          <fileid>9</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>static/images/epm/teliksandi_recaptcha.png</filename>
+          <mime_type>image/png</mime_type>
+          <hash>3bdefdff750f78af8f22056aa8ccadca</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1674</filesize>
+          <mtime>2026-12-18 09:00:22</mtime>
+        </file>
+      </files>
+      <format>other</format>
+      <language>en</language>
+      <security>public</security>
+      <content>install</content>
+    </document>
+    <document id='http://bazaar.eprints.org/id/document/2'>
+      <docid>2</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id='http://bazaar.eprints.org/id/file/10'>
+          <fileid>10</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2</objectid>
+          <filename>static/images/epm/teliksandi_recaptcha.png</filename>
+          <mime_type>image/png</mime_type>
+          <hash>3bdefdff750f78af8f22056aa8ccadca</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1674</filesize>
+          <mtime>2026-12-18 09:00:22</mtime>
+        </file>
+      </files>
+      <mime_type>image/png</mime_type>
+      <format>image</format>
+      <language>en</language>
+      <security>public</security>
+      <main>static/images/epm/teliksandi_recaptcha.png</main>
+      <content>coverimage</content>
+    </document>
+  </documents>
+  <version>1.0.0</version>
+  <controller>EPMC::TeliksandiRecaptcha</controller>
+  <creators>
+    <item>
+      <name>
+        <family>Kurniawan</family>
+        <given>Aris</given>
+      </name>
+      <id>repository@unsoed.ac.id</id>
+    </item>
+  </creators>
+  <datestamp>2026-12-18 09:00:22</datestamp>
+  <title>Teliksandi Google reCAPTCHA</title>
+  <description>Bilingual (English &amp; Bahasa Indonesia) Google reCAPTCHA v2 ('I'm not a robot' Checkbox) protection for EPrints 3.3.x Login (/cgi/users/login) with an Admin configuration &amp; live key self-test screen (Admin -&gt; Config Tools -&gt; Teliksandi Google reCAPTCHA), 1-click EN/ID language switcher, and 4-layer anti-lockout safeguards (standby when unconfigured, verify-before-activate, fail-open on Google network timeout, and 100% non-destructive routing).</description>
+  <home_page>https://github.com/ariskurniawan-bit/teliksandi-recaptcha</home_page>
+  <icon>images/epm/teliksandi_recaptcha.png</icon>
+</epm>
